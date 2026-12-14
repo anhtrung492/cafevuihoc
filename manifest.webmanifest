@@ -1,0 +1,23 @@
+{
+  "name": "Bé Vui Học – Vừa chơi vừa học",
+  "short_name": "Bé Vui Học",
+  "description": "Web trò chơi vừa chơi vừa học chữ, học đếm, học toán và làm quen máy tính cho bé 3–6 tuổi.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#bde7ff",
+  "theme_color": "#bde7ff",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
